@@ -23,8 +23,11 @@ Reference checkouts of the upstream repos sit beside this one under `../VanillaE
 - **Comments describe the present, git describes the past.** No dates, previous values,
   dropped attempts or "seen in game" notes in any comment; that history is the commit message.
   Shipped XML is comment-stripped at deploy (`StageMod`), so a def header costs nothing.
-- **No em dashes in player-facing text** (labels, descriptions, `Keyed/`, `About.xml`,
-  `.steamworkshop/`); reflow the sentence. Code, comments and this file are unaffected.
+- **Player-facing text follows `l10n/languages/English.md`** (def labels and descriptions,
+  `Keyed/`, `About.xml`, `.steamworkshop/`): read it before writing or changing any. Its
+  mechanical rules (no dashes, semicolons, "Whether" openers or parenthetical asides) are
+  checked by `Scripts/check-translations.py` as `[player text]` warnings, which `--strict` turns
+  into release errors. Code, comments and this file are unaffected.
 
 ## Commands
 
