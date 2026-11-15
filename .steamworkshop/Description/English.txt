@@ -35,7 +35,7 @@ A: No. Without it you get the set and the Breach Jump; the Breach Burn only exis
 A: No, though it's definitely designed with VGE2's ship-to-ship combat in mind, and the purple flame just looks cooler.
 
 [b]Q: How do I get it?[/b]
-A: Research VFE Pirates' "Spacer Warcaskets" project, then weld it on at the warcasket foundry like any other set. Mix and match the pieces with VFE Pirates' own sets as you please.
+A: Research VFE Pirates' "Spacer Warcaskets" project, then weld it on at the warcasket foundry like any other set. With Odyssey you also need the research that unlocks the vacsuit, or the combat vacsuit if you run VGE2. Mix and match the pieces with VFE Pirates' own sets as you please.
 
 [b]Q: Is this imbalanced?[/b]
 A: That's up to you. The defaults are balanced against VFE Pirates' other late spacer sets. If you want it easier or harder, tweak the ability cost, cooldown, range, damage etc in the mod settings. Your colony, your rules.

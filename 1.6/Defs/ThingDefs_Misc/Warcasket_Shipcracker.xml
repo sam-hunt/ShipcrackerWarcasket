@@ -5,6 +5,13 @@
     1.6/Defs/ThingDefs_Misc/Apparel_Various.xml); fields not discussed here are Siegebreaker's,
     VFEP_SpacerWarcaskets research prereq included.
 
+    Research: under Odyssey all three pieces also need the vacsuit's research, since the set
+    is space gear there and already costs gravlite. Odyssey puts the vacsuit behind
+    OrbitalTech; the VGE root swaps that entry for wherever VGE puts its vacsuits
+    (Patches/ResearchPrerequisite.xml there). The foundry lists a piece only when
+    BuildableDef.IsResearchFinished holds, which wants every entry finished
+    (VFEP's Dialog_WarcasketCustomization), so an extra list item is the whole gate.
+
     Tuning. Reference numbers are VFEP's 10th-generation sets (Siegebreaker, Guardian,
     Controller, Sarcophagus, Brute). A close-combat suit pitched at Brute and Guardian
     effectiveness, priced a little under them:
@@ -47,8 +54,8 @@
 
     Compat patches reach this def from 1.6/Patches/SOS2Patch.xml (EVA tag, cold insulation),
     the 1.6/Mods/VanillaGravshipExpanded/Patches/ root (vacuum resistance, space walking,
-    astrofuel) and the 1.6/Mods/CombatExtended/Patches/ root (plating on CE's scale, bulk,
-    carry capacity, shield, costs); see their headers.
+    astrofuel, the research prereq) and the 1.6/Mods/CombatExtended/Patches/ root (plating on
+    CE's scale, bulk, carry capacity, shield, costs); see their headers.
 
     renderNodeProperties: the thruster-glow node (Source/1.6/Rendering/, alpha from the
     ability's thrusterGlowCurve). The art is desaturated and color tints it chemfuel orange,
@@ -97,6 +104,7 @@
     </costList>
     <researchPrerequisites>
       <li>VFEP_SpacerWarcaskets</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">OrbitalTech</li>
     </researchPrerequisites>
     <apparel>
       <bodyPartGroups>

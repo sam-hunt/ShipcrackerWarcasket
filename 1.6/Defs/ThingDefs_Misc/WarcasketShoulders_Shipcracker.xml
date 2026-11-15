@@ -3,7 +3,8 @@
   <!--
     Templated from VFEP's VFEP_WarcasketShoulders_Siegebreaker (VFEP commit e237aba,
     1.6/Defs/ThingDefs_Misc/Apparel_Various.xml); fields not discussed here are Siegebreaker's.
-    Tags, blunt plating and the Odyssey GravlitePanel split follow the armor's header.
+    Tags, blunt plating, the Odyssey GravlitePanel split and the Odyssey research prereq follow
+    the armor's header.
 
     Tuning: Plasteel 70 (Siegebreaker 60) is the 10th-gen shoulder-to-armor ratio, roughly 0.4
     (Siegebreaker 60/145, Guardian 80/200, Controller 60/150, Sarcophagus 60/145, Brute
@@ -70,6 +71,7 @@
     </costList>
     <researchPrerequisites>
       <li>VFEP_SpacerWarcaskets</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">OrbitalTech</li>
     </researchPrerequisites>
     <apparel>
       <bodyPartGroups>

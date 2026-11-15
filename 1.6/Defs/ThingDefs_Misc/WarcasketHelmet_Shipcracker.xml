@@ -3,8 +3,8 @@
   <!--
     Templated from VFEP's VFEP_WarcasketHelmet_Siegebreaker (VFEP commit e237aba,
     1.6/Defs/ThingDefs_Misc/Apparel_Headgear.xml); fields not discussed here, uiIconScale
-    included, are Siegebreaker's. Tags, blunt plating (the Guardian helmet's 1.5) and the
-    Odyssey GravlitePanel split follow the armor's header.
+    included, are Siegebreaker's. Tags, blunt plating (the Guardian helmet's 1.5), the
+    Odyssey GravlitePanel split and the Odyssey research prereq follow the armor's header.
 
     Tuning: ComponentSpacer 2 / Plasteel 70 (Siegebreaker 2 / 50, Guardian 2 / 70) at the
     10th-gen helmet-to-armor ratios: components a third of the armor's (2:6, Controller 4:12),
@@ -61,6 +61,7 @@
     </costList>
     <researchPrerequisites>
       <li>VFEP_SpacerWarcaskets</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">OrbitalTech</li>
     </researchPrerequisites>
     <apparel>
       <bodyPartGroups>

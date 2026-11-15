@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  The set's Odyssey research prereq under Vanilla Gravship Expanded. The main-tree defs gate
+  all three pieces behind OrbitalTech, the vacsuit's research in Odyssey. VGE1 repurposes
+  OrbitalTech for vac barriers and orbital scanners and moves the vacsuits to
+  VGE_OxygenNetwork (its Patches/ResearchProjects.xml), so the entry follows them there.
+
+  With VGE2 the entry becomes VGE_AdvancedOrbitalTech instead, the research of its combat
+  vacsuit: the closest thing VGE has to this set (spacer combat armor for vacuum, paid in
+  spacer components, plasteel and gravlite panels) and the model for the set's gravlite
+  cost. It sits one project past AdvancedGravtech, which is also what unlocks crafting the
+  panels, and AdvancedGravtech's chain runs through StandardGravtech and so through
+  VGE_OxygenNetwork, so the vacsuit research stays implied.
+
+  One conditional rather than a second load root for VGE2: VGE2 hard-depends on VGE1, so
+  this root is open whenever VGE2 is active, and a single operation leaves exactly one
+  entry without relying on patch order between two roots. The probe is VGE2's own def, the
+  one the match branch references, so the gate and the reference cannot disagree.
+-->
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="VGE_AdvancedOrbitalTech"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/VFEPirates.WarcasketDef[defName="SCWC_Warcasket_Shipcracker" or defName="SCWC_WarcasketShoulders_Shipcracker" or defName="SCWC_WarcasketHelmet_Shipcracker"]/researchPrerequisites/li[text()="OrbitalTech"]</xpath>
+      <value>
+        <li>VGE_AdvancedOrbitalTech</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>Defs/VFEPirates.WarcasketDef[defName="SCWC_Warcasket_Shipcracker" or defName="SCWC_WarcasketShoulders_Shipcracker" or defName="SCWC_WarcasketHelmet_Shipcracker"]/researchPrerequisites/li[text()="OrbitalTech"]</xpath>
+      <value>
+        <li>VGE_OxygenNetwork</li>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

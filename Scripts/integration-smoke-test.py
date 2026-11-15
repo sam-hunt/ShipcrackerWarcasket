@@ -27,14 +27,14 @@ engine.PACKAGE_ID = "shunter.shipcrackerwarcasket"
 # are its deps, Vanilla Gravship Expanded requires Odyssey). Then the
 # optional mods this repo integrates with. Vanilla Gravship Expanded
 # (chapter 1): LoadFolders.xml opens the 1.6/Mods/VanillaGravshipExpanded
-# root on its package id, and that root's four patches (vacuum parity, the
-# helmet's VGE oxygen comp, astrofuel, space walking) only ever run with it
-# active. Combat Extended: it opens the 1.6/Mods/CombatExtended root, whose
-# patches rescale the set's stats and the blast's penetration and would
-# fail silently against a renamed node. It loads after VFEP, where its own
-# About.xml puts it. Each sits before our mod, as the mod a compat root
-# complements should. Probe last (auto-quit). Plain ids on purpose; see the
-# refresh shim's "_steam" note.
+# root on its package id, and that root's five patches (vacuum parity, the
+# helmet's VGE oxygen comp, astrofuel, space walking, the research prereq)
+# only ever run with it active. Combat Extended: it opens the
+# 1.6/Mods/CombatExtended root, whose patches rescale the set's stats and
+# the blast's penetration and would fail silently against a renamed node.
+# It loads after VFEP, where its own About.xml puts it. Each sits before our
+# mod, as the mod a compat root complements should. Probe last (auto-quit).
+# Plain ids on purpose; see the refresh shim's "_steam" note.
 # Save Our Ship 2 is deliberately absent: 1.6/Patches/SOS2Patch.xml is a
 # best-effort mirror of VFEP's own patch (its header), checked statically by
 # Tests/1.6/CompatPatchTests.cs and never booted here.
