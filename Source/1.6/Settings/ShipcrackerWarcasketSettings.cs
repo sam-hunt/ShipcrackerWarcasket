@@ -166,10 +166,12 @@ public partial class ShipcrackerWarcasketSettings : ModSettings
     // The header's text in the medium font after its icon, a square as tall as the header; a
     // header without one (the landing's, or one whose texture is missing) starts its text at
     // the left edge rather than after an empty slot.
+    // The height is the icon's: the icons are full-bleed art, which a square much under 48px
+    // blurs past recognition.
     private static void SectionHeader(Listing_Standard listing, string key, Texture2D icon, bool first = false)
     {
         const float headerGap = 4f;
-        const float headerHeight = 32f;
+        const float headerHeight = 48f;
         const float iconPad = 8f;
         if (!first)
             listing.Gap(SectionGap);
