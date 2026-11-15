@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Mod settings: each section's summary line now sits under its header, above the sliders.
 - With Odyssey, the set now also needs the research that unlocks the vacsuit, or the combat vacsuit's research with Vanilla Gravship Expanded - Chapter 2. Suits already built are unaffected.
 - Warcasket descriptions, settings tooltips and the mod summary reworded to match vanilla and VFE Pirates phrasing; the set now shares VFE Pirates' 10th generation lore paragraph.
 - All nine translations updated to the reworded text (machine-assisted, native review welcome).

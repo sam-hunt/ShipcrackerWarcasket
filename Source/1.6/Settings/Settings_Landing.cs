@@ -94,6 +94,7 @@ public partial class ShipcrackerWarcasketSettings
     private void DrawLandingSection(Listing_Standard listing)
     {
         SectionHeader(listing, "SCWC_SectionLanding", null);
+        SummaryRow(listing, LandingSummary);
         blastRadius.DoRow(listing);
         roofRadius.DoRow(listing);
         creatureDamage.DoRow(listing);
@@ -101,7 +102,6 @@ public partial class ShipcrackerWarcasketSettings
         wallDamage.DoRow(listing);
         structureDamage.DoRow(listing);
         shouldersBonus.DoRow(listing);
-        SummaryRow(listing, LandingSummary);
     }
 
     // What a landing deals to structures without and with the shoulders, whose bonus adds to

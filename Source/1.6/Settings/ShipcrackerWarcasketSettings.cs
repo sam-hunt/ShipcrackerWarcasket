@@ -24,7 +24,7 @@ namespace ShipcrackerWarcasket;
 // row shows through Tunable.DisplayScale, the summary counts in it, and the section icons are
 // the gizmos' own, which the VGE art root already recolors by path. The damage rows read in
 // the numbers a landing deals, converted to the SCWC_Breach def's factors by BreachTuning. The
-// jump and landing sections each end on a line of what their sliders amount to.
+// jump and landing sections each open on a line of what their sliders amount to.
 //
 // What a write leaves on live ability instances (a running cooldown, a tooltip cache, fuel
 // above a lowered capacity) is caught up by each instance on its next gizmo request, keyed
@@ -84,8 +84,9 @@ public partial class ShipcrackerWarcasketSettings : ModSettings
         ResetLandingSettings();
     }
 
-    // One row per tunable under a header per section: the jump, the burn's toggle, then the
-    // landing, so the two sections headed by a gizmo icon sit together; a reset button below.
+    // A header per section, the section's summary under it where it has one, then one row per
+    // tunable: the jump, the burn's toggle, then the landing, so the two sections headed by a
+    // gizmo icon sit together; a reset button below.
     // Sections are set apart by whitespace and a medium-font header rather than rules, which
     // read as more sliders, and the rows sit indented under their header; the last section
     // closes on the same gap so the list does not end flush on its last row. The sections
@@ -127,7 +128,8 @@ public partial class ShipcrackerWarcasketSettings : ModSettings
         }
     }
 
-    // A muted line under a section's rows, indented and padded as they are, as tall as its text.
+    // A muted line in a section, indented and padded as its rows are, as tall as its text, with
+    // a row's gap below it.
     private static void SummaryRow(Listing_Standard listing, Func<string> summary)
     {
         string text = summary();
@@ -138,6 +140,7 @@ public partial class ShipcrackerWarcasketSettings : ModSettings
         GUI.color = ColoredText.SubtleGrayColor;
         Widgets.Label(rect, text);
         GUI.color = Color.white;
+        listing.Gap(Tunable.RowGap);
     }
 
     // A checkbox row laid out as a Tunable row is, the box where a slider row shows its value.

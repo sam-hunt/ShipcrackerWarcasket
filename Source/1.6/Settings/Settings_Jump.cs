@@ -74,11 +74,11 @@ public partial class ShipcrackerWarcasketSettings
     private void DrawJumpSection(Listing_Standard listing)
     {
         SectionHeader(listing, "SCWC_SectionJump", jumpDef.icon, first: true);
+        SummaryRow(listing, JumpSummary);
         fuelPerJump.DoRow(listing);
         tankCapacity.DoRow(listing);
         jumpRange.DoRow(listing);
         cooldown.DoRow(listing);
-        SummaryRow(listing, JumpSummary);
     }
 
     // What the jump's sliders amount to, in the tank's own fuel: its size, the jumps it holds
