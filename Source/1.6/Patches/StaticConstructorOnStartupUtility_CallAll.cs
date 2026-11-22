@@ -1,3 +1,4 @@
+using System;
 using HarmonyLib;
 using Verse;
 
@@ -14,8 +15,22 @@ namespace ShipcrackerWarcasket.Patches;
 // itself (ModInit is one of the constructors it runs), so that invocation never reaches the
 // postfix; ModInit runs Startup.Run directly for it. Dev-mode def hot reload never calls
 // CallAll and stays best-effort, as it is for vanilla.
+//
+// The catch is this path's own: vanilla catches a throw from each static constructor, ModInit's
+// among them, but one from a postfix would leave CallAll and reach the load pipeline's queue of
+// finishing work.
 [HarmonyPatch(typeof(StaticConstructorOnStartupUtility), nameof(StaticConstructorOnStartupUtility.CallAll))]
 public static class StaticConstructorOnStartupUtility_CallAll
 {
-    public static void Postfix() => Startup.Run();
+    public static void Postfix()
+    {
+        try
+        {
+            Startup.Run();
+        }
+        catch (Exception e)
+        {
+            Log.Error($"[Shipcracker Warcasket] Startup failed on a play-data reload: {e}");
+        }
+    }
 }

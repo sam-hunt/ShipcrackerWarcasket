@@ -5,11 +5,15 @@ Root namespace `ShipcrackerWarcasket`; Harmony patch classes live in `Patches/` 
 `[Shipcracker Warcasket]` prefix. Every class header carries its own rationale; the rules below
 are the ones that decide where new code goes.
 
-- **Patch timing is the load-bearing hazard of this mod.** `PatchAll` runs from the
+- **Patch timing is the load-bearing hazard of this mod.** The patches are applied from the
   `[StaticConstructorOnStartup]` in `ModInit.cs`, never from the `Mod` subclass constructor:
   Mod constructors run before defs load, and applying a patch runs the target type's static
   ctor, which permanently breaks a VFEP type whose cctor resolves defs (the BetterTradersGuild
   v1.1.0 CWTL incident). Keep it there; the header has the full account.
+- **`ModInit` patches class by class, never through `Harmony.PatchAll`**, which stops at the
+  first class that throws: a failing class costs its own patch and an error in the log, and
+  every other class and `Startup.Run` still run. A new patch needs only its `[HarmonyPatch]`
+  attribute to be picked up.
 - **Startup def-derived state must survive an in-process play-data reload.** A mid-session
   language switch rebuilds every def, but a type initializer runs once. Anything that reads or
   writes defs at startup, or caches a def instance, goes in the idempotent `Startup.Run`,
