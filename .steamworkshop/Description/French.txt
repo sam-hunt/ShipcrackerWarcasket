@@ -34,8 +34,8 @@ R : Non. Sans Odyssey, vous obtenez l'ensemble et le saut de brèche. La poussé
 [b]Q : Faut-il VGE ?[/b]
 R : Non, même si le mod a clairement été pensé pour les combats entre vaisseaux de VGE2, et que la flamme violette a nettement plus d'allure.
 
-[b]Q : Comment l'obtenir ?[/b]
-R : Recherchez le projet « spacer warcaskets » (warcaskets spatiaux) de VFE Pirates, puis soudez-le sur un colon à la fonderie de warcaskets, comme tout autre ensemble. Combinez librement ses pièces avec celles des ensembles de VFE Pirates.
+[b]Q : Comment obtenir l'ensemble ?[/b]
+R : Recherchez le projet « spacer warcaskets » (warcaskets spatiaux) de VFE Pirates, puis soudez l'ensemble sur un colon à la fonderie de warcaskets, comme tout autre ensemble. Avec Odyssey, il faut aussi la recherche qui débloque la combinaison pressurisée, ou la combinaison pressurisée de combat avec VGE2. Combinez librement ses pièces avec celles des ensembles de VFE Pirates.
 
 [b]Q : Est-ce que c'est déséquilibré ?[/b]
 R : À vous de voir. Les valeurs par défaut sont équilibrées par rapport aux autres ensembles spatiaux avancés de VFE Pirates. Vous le voulez plus facile ou plus difficile ? Ajustez le coût de la capacité, le temps de recharge, la portée, les dégâts et le reste dans les paramètres du mod. Votre colonie, vos règles.

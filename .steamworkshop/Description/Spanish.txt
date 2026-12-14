@@ -19,7 +19,7 @@ Con Odyssey, el conjunto completo resiste el vacío, y sus funciones espaciales 
 [hr][/hr]
 [h1]Compatibilidad con mods[/h1]
 [list]
-[*]Seguro de añadir a partidas existentes.
+[*]Se puede añadir sin riesgo a partidas existentes.
 [*]No es seguro quitarlo mientras haya alguien sepultado en el conjunto.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]Combat Extended[/url]: valores de armadura, volumen equipado y capacidades de masa y de volumen a la par de otros ataúdes de guerra de la era espacial, y el casco bloquea el humo de CE.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3609835606]Vanilla Gravship Expanded[/url]: sigue sus reglas de vacío para ataúdes de guerra, y el casco lleva su propia reserva de oxígeno recargable. Mejora la velocidad en los paseos espaciales, y el salto quema astrocombustible en lugar de biocombustible (¡púrpura!).
@@ -35,7 +35,7 @@ R: No. Sin él tienes el conjunto y el salto de brecha. El impulso de brecha sol
 R: No, aunque está pensado sin duda para el combate entre naves de VGE2, y la llama púrpura queda mucho mejor.
 
 [b]P: ¿Cómo lo consigo?[/b]
-R: Investiga el proyecto "ataúdes de guerra de la era espacial" de VFE Pirates y móntalo en la forja de ataúd de guerra como cualquier otro conjunto. Combina las piezas con las series de VFE Pirates como quieras.
+R: Investiga el proyecto "ataúdes de guerra de la era espacial" de VFE Pirates y móntalo en la forja de ataúd de guerra como cualquier otro conjunto. Con Odyssey también necesitas la investigación que desbloquea el traje de vacío, o el traje de vacío de combate si usas VGE2. Combina las piezas con las series de VFE Pirates como quieras.
 
 [b]P: ¿Está desequilibrado?[/b]
 R: Eso lo decides tú. Los valores por defecto están equilibrados frente a las demás series avanzadas de la era espacial de VFE Pirates. Si lo quieres más fácil o más difícil, ajusta el coste de la habilidad, el enfriamiento, el alcance, el daño y demás en las opciones del mod. Tu colonia, tus reglas.
